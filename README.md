@@ -1,6 +1,6 @@
 # Signa
 
-Signa is a two-factor authentication app for Deepin 25. It keeps your one-time codes in an encrypted vault and shows the current code of each account with a countdown ring. It is written in Python with Qt 6 (PyQt6) and uses the official Deepin "chameleon" style.
+Signa is a two-factor authentication app for Deepin 25 (and the next Deepin 27). It keeps your one-time codes in an encrypted vault and shows the current code of each account with a countdown ring. It is written in Python with Qt 6 (PyQt6) and uses the official Deepin "chameleon" style.
 
 <p align="center">
   <img src="assets/signa.png" alt="Signa icon" width="160">
